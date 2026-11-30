@@ -241,6 +241,17 @@
    "stop": 85.05428532191685,
    "tp": 81.74571772984096,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 2.1x la media"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T14:15:00+01:00",
+   "sym": "GC=F",
+   "name": "Oro",
+   "side": "SHORT",
+   "entry": 3664.89990234375,
+   "stop": 3695.8713727678573,
+   "tp": 3633.9284319196427,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.5x la media"
   }
  ],
  "reported": "2026-11-27"
