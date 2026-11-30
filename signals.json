@@ -197,6 +197,28 @@
    "stop": 91.58142525809151,
    "tp": 89.59856741768974,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.6x la media"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T10:30:00+01:00",
+   "sym": "CL=F",
+   "name": "Petrolio WTI",
+   "side": "LONG",
+   "entry": 84.30000305175781,
+   "stop": 82.74857439313617,
+   "tp": 85.85143171037946,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.9x la media"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T10:30:00+01:00",
+   "sym": "BZ=F",
+   "name": "Petrolio Brent",
+   "side": "LONG",
+   "entry": 92.12999725341797,
+   "stop": 90.52714429582868,
+   "tp": 93.73285021100726,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.3x la media"
   }
  ],
  "reported": "2026-11-27"
