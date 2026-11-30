@@ -219,6 +219,28 @@
    "stop": 90.52714429582868,
    "tp": 93.73285021100726,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.3x la media"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T12:45:00+01:00",
+   "sym": "ENI.MI",
+   "name": "Eni",
+   "side": "SHORT",
+   "entry": 24.600000381469727,
+   "stop": 24.84000151497977,
+   "tp": 24.35999924795968,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.1x la media"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T12:45:00+01:00",
+   "sym": "CL=F",
+   "name": "Petrolio WTI",
+   "side": "SHORT",
+   "entry": 83.4000015258789,
+   "stop": 85.05428532191685,
+   "tp": 81.74571772984096,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 2.1x la media"
   }
  ],
  "reported": "2026-11-27"
