@@ -1,50 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-11-23",
-   "time": "2026-11-23T13:30:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "LONG",
-   "entry": 31.420000076293945,
-   "stop": 30.13999911717006,
-   "tp": 32.70000103541783,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "2026-11-23T15:00:00+01:00",
-   "sym": "UCG.MI",
-   "name": "UniCredit",
-   "side": "LONG",
-   "entry": 76.86000061035156,
-   "stop": 75.64856828962054,
-   "tp": 78.07143293108258,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 3.5x la media"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "2026-11-23T15:00:00+01:00",
-   "sym": "BAMI.MI",
-   "name": "Banco BPM",
-   "side": "LONG",
-   "entry": 14.069999694824219,
-   "stop": 13.817142486572266,
-   "tp": 14.322856903076172,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.1x la media"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "2026-11-23T16:15:00+01:00",
-   "sym": "NG=F",
-   "name": "Gas naturale",
-   "side": "SHORT",
-   "entry": 3.4519999027252197,
-   "stop": 3.5791427407945906,
-   "tp": 3.324857064655849,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.3x la media"
-  },
-  {
    "date": "2026-11-24",
    "time": "2026-11-24T13:15:00+01:00",
    "sym": "^VIX",
@@ -273,6 +229,28 @@
    "entry": 23.299999237060547,
    "stop": 24.165713174002512,
    "tp": 22.43428530011858,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T10:00:00+01:00",
+   "sym": "ENEL.MI",
+   "name": "Enel",
+   "side": "LONG",
+   "entry": 9.817999839782715,
+   "stop": 9.709427561078753,
+   "tp": 9.926572118486677,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T10:00:00+01:00",
+   "sym": "^VIX",
+   "name": "VIX",
+   "side": "SHORT",
+   "entry": 21.239999771118164,
+   "stop": 22.342857088361466,
+   "tp": 20.137142453874862,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
   }
  ],
