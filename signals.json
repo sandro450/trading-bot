@@ -296,6 +296,17 @@
    "stop": 83.11714172363281,
    "tp": 86.00285339355469,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.4x la media"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T16:30:00+01:00",
+   "sym": "^VIX",
+   "name": "VIX",
+   "side": "SHORT",
+   "entry": 20.059999465942383,
+   "stop": 21.38857024056571,
+   "tp": 18.731428691319056,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
   }
  ],
  "reported": "2026-11-30"
