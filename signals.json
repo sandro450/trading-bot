@@ -274,6 +274,28 @@
    "stop": 3663.057059151786,
    "tp": 3718.942940848214,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.0x la media"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T14:15:00+01:00",
+   "sym": "GC=F",
+   "name": "Oro",
+   "side": "SHORT",
+   "entry": 3679.800048828125,
+   "stop": 3713.285818917411,
+   "tp": 3646.314278738839,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.8x la media"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T14:15:00+01:00",
+   "sym": "CL=F",
+   "name": "Petrolio WTI",
+   "side": "LONG",
+   "entry": 84.55999755859375,
+   "stop": 83.11714172363281,
+   "tp": 86.00285339355469,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.4x la media"
   }
  ],
  "reported": "2026-11-30"
