@@ -252,6 +252,28 @@
    "stop": 22.342857088361466,
    "tp": 20.137142453874862,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T12:15:00+01:00",
+   "sym": "BRE.MI",
+   "name": "Brembo",
+   "side": "SHORT",
+   "entry": 9.274999618530273,
+   "stop": 9.479285103934151,
+   "tp": 9.070714133126396,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.1x la media"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T12:15:00+01:00",
+   "sym": "GC=F",
+   "name": "Oro",
+   "side": "LONG",
+   "entry": 3691.0,
+   "stop": 3663.057059151786,
+   "tp": 3718.942940848214,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.0x la media"
   }
  ],
  "reported": "2026-11-30"
