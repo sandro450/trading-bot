@@ -285,6 +285,28 @@
    "stop": 3.487142699105399,
    "tp": 3.580857140677316,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.9x la media"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T12:15:00+01:00",
+   "sym": "STLAM.MI",
+   "name": "Stellantis",
+   "side": "SHORT",
+   "entry": 3.309999942779541,
+   "stop": 3.4069999967302596,
+   "tp": 3.2129998888288225,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.9x la media"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T12:15:00+01:00",
+   "sym": "^VIX",
+   "name": "VIX",
+   "side": "SHORT",
+   "entry": 19.649999618530273,
+   "stop": 20.329999378749303,
+   "tp": 18.969999858311244,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
   }
  ],
  "reported": "2026-12-01"
