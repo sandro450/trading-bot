@@ -274,6 +274,17 @@
    "stop": 88.47857339041573,
    "tp": 85.98143332345145,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 2.0x la media"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T12:45:00+01:00",
+   "sym": "NG=F",
+   "name": "Gas naturale",
+   "side": "SHORT",
+   "entry": 3.4700000286102295,
+   "stop": 3.515714475086757,
+   "tp": 3.424285582133702,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.7x la media"
   }
  ],
  "reported": "2026-12-02"
