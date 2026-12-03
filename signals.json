@@ -1,61 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-11-25",
-   "time": "2026-11-25T10:15:00+01:00",
-   "sym": "ISP.MI",
-   "name": "Intesa Sanpaolo",
-   "side": "SHORT",
-   "entry": 5.638000011444092,
-   "stop": 5.7474285534449985,
-   "tp": 5.528571469443185,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.2x la media"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2026-11-25T10:30:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "LONG",
-   "entry": 29.170000076293945,
-   "stop": 26.812856674194336,
-   "tp": 31.527143478393555,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2026-11-25T12:15:00+01:00",
-   "sym": "NG=F",
-   "name": "Gas naturale",
-   "side": "LONG",
-   "entry": 3.6679999828338623,
-   "stop": 3.596571479524885,
-   "tp": 3.7394284861428395,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.3x la media"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2026-11-25T14:45:00+01:00",
-   "sym": "ENI.MI",
-   "name": "Eni",
-   "side": "LONG",
-   "entry": 23.795000076293945,
-   "stop": 23.580713272094727,
-   "tp": 24.009286880493164,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.1x la media"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "2026-11-25T14:45:00+01:00",
-   "sym": "LDO.MI",
-   "name": "Leonardo",
-   "side": "LONG",
-   "entry": 49.619998931884766,
-   "stop": 48.925713130405974,
-   "tp": 50.31428473336356,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.3x la media"
-  },
-  {
    "date": "2026-11-26",
    "time": "2026-11-26T15:45:00+01:00",
    "sym": "ISP.MI",
