@@ -285,6 +285,17 @@
    "stop": 21.658570970807755,
    "tp": 18.481428418840682,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T12:15:00+01:00",
+   "sym": "^VIX",
+   "name": "VIX",
+   "side": "SHORT",
+   "entry": 20.149999618530273,
+   "stop": 21.735713141305105,
+   "tp": 18.564286095755442,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
   }
  ],
  "reported": "2026-12-03"
