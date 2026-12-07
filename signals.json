@@ -318,6 +318,17 @@
    "stop": 378.0071454729353,
    "tp": 372.29284232003346,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.3x la media"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "2026-12-07T16:30:00+01:00",
+   "sym": "BAMI.MI",
+   "name": "Banco BPM",
+   "side": "LONG",
+   "entry": 13.779999732971191,
+   "stop": 13.655713626316615,
+   "tp": 13.904285839625768,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
   }
  ],
  "reported": "2026-12-04"
