@@ -296,6 +296,28 @@
    "stop": 84.52714320591518,
    "tp": 81.81285313197544,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.1x la media"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "2026-12-07T15:30:00+01:00",
+   "sym": "ENEL.MI",
+   "name": "Enel",
+   "side": "LONG",
+   "entry": 9.991999626159668,
+   "stop": 9.936570167541504,
+   "tp": 10.047429084777832,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.4x la media"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "2026-12-07T15:30:00+01:00",
+   "sym": "RACE.MI",
+   "name": "Ferrari",
+   "side": "SHORT",
+   "entry": 375.1499938964844,
+   "stop": 378.0071454729353,
+   "tp": 372.29284232003346,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.3x la media"
   }
  ],
  "reported": "2026-12-04"
