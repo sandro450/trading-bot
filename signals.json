@@ -252,6 +252,17 @@
    "stop": 13.655713626316615,
    "tp": 13.904285839625768,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T10:15:00+01:00",
+   "sym": "ENI.MI",
+   "name": "Eni",
+   "side": "LONG",
+   "entry": 24.959999084472656,
+   "stop": 24.55714362008231,
+   "tp": 25.362854548863,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
   }
  ],
  "reported": "2026-12-07"
