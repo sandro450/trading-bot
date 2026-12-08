@@ -263,6 +263,28 @@
    "stop": 24.55714362008231,
    "tp": 25.362854548863,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T14:45:00+01:00",
+   "sym": "ENI.MI",
+   "name": "Eni",
+   "side": "SHORT",
+   "entry": 24.7549991607666,
+   "stop": 24.910712378365652,
+   "tp": 24.59928594316755,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.1x la media"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T14:45:00+01:00",
+   "sym": "^VIX",
+   "name": "VIX",
+   "side": "LONG",
+   "entry": 22.68000030517578,
+   "stop": 22.00857162475586,
+   "tp": 23.351428985595703,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo"
   }
  ],
  "reported": "2026-12-07"
