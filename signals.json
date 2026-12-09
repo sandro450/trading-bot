@@ -1,83 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-12-01",
-   "time": "2026-12-01T10:00:00+01:00",
-   "sym": "ENEL.MI",
-   "name": "Enel",
-   "side": "LONG",
-   "entry": 9.817999839782715,
-   "stop": 9.709427561078753,
-   "tp": 9.926572118486677,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T10:00:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "SHORT",
-   "entry": 21.239999771118164,
-   "stop": 22.342857088361466,
-   "tp": 20.137142453874862,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T12:15:00+01:00",
-   "sym": "BRE.MI",
-   "name": "Brembo",
-   "side": "SHORT",
-   "entry": 9.274999618530273,
-   "stop": 9.479285103934151,
-   "tp": 9.070714133126396,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.1x la media"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T12:15:00+01:00",
-   "sym": "GC=F",
-   "name": "Oro",
-   "side": "LONG",
-   "entry": 3691.0,
-   "stop": 3663.057059151786,
-   "tp": 3718.942940848214,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.0x la media"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T14:15:00+01:00",
-   "sym": "GC=F",
-   "name": "Oro",
-   "side": "SHORT",
-   "entry": 3679.800048828125,
-   "stop": 3713.285818917411,
-   "tp": 3646.314278738839,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.8x la media"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T14:15:00+01:00",
-   "sym": "CL=F",
-   "name": "Petrolio WTI",
-   "side": "LONG",
-   "entry": 84.55999755859375,
-   "stop": 83.11714172363281,
-   "tp": 86.00285339355469,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.4x la media"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2026-12-01T16:30:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "SHORT",
-   "entry": 20.059999465942383,
-   "stop": 21.38857024056571,
-   "tp": 18.731428691319056,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
-  },
-  {
    "date": "2026-12-02",
    "time": "2026-12-02T10:00:00+01:00",
    "sym": "NG=F",
@@ -285,6 +208,28 @@
    "stop": 22.00857162475586,
    "tp": 23.351428985595703,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T09:30:00+01:00",
+   "sym": "LDO.MI",
+   "name": "Leonardo",
+   "side": "SHORT",
+   "entry": 55.310001373291016,
+   "stop": 56.23714392525809,
+   "tp": 54.38285882132394,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.4x la media"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T09:30:00+01:00",
+   "sym": "BZ=F",
+   "name": "Petrolio Brent",
+   "side": "LONG",
+   "entry": 91.0199966430664,
+   "stop": 89.49999673025948,
+   "tp": 92.53999655587333,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 4.4x la media"
   }
  ],
  "reported": "2026-12-08"
