@@ -241,6 +241,17 @@
    "stop": 3.624857187271118,
    "tp": 3.5271427631378174,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.4x la media"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T15:00:00+01:00",
+   "sym": "CL=F",
+   "name": "Petrolio WTI",
+   "side": "LONG",
+   "entry": 82.98999786376953,
+   "stop": 81.92428261893136,
+   "tp": 84.0557131086077,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 2.0x la media"
   }
  ],
  "reported": "2026-12-08"
