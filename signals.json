@@ -230,6 +230,17 @@
    "stop": 89.49999673025948,
    "tp": 92.53999655587333,
    "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 4.4x la media"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T11:15:00+01:00",
+   "sym": "NG=F",
+   "name": "Gas naturale",
+   "side": "SHORT",
+   "entry": 3.5759999752044678,
+   "stop": 3.624857187271118,
+   "tp": 3.5271427631378174,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.4x la media"
   }
  ],
  "reported": "2026-12-08"
