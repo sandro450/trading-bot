@@ -1,39 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-12-03",
-   "time": "2026-12-03T12:45:00+01:00",
-   "sym": "NG=F",
-   "name": "Gas naturale",
-   "side": "SHORT",
-   "entry": 3.4700000286102295,
-   "stop": 3.515714475086757,
-   "tp": 3.424285582133702,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.7x la media"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "2026-12-03T15:00:00+01:00",
-   "sym": "STLAM.MI",
-   "name": "Stellantis",
-   "side": "SHORT",
-   "entry": 3.2179999351501465,
-   "stop": 3.32257148197719,
-   "tp": 3.113428388323103,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.4x la media"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "2026-12-03T15:00:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "SHORT",
-   "entry": 20.06999969482422,
-   "stop": 21.658570970807755,
-   "tp": 18.481428418840682,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
-  },
-  {
    "date": "2026-12-04",
    "time": "2026-12-04T12:15:00+01:00",
    "sym": "^VIX",
