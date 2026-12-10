@@ -1,61 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-12-02",
-   "time": "2026-12-02T10:00:00+01:00",
-   "sym": "NG=F",
-   "name": "Gas naturale",
-   "side": "LONG",
-   "entry": 3.5339999198913574,
-   "stop": 3.487142699105399,
-   "tp": 3.580857140677316,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.9x la media"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2026-12-02T12:15:00+01:00",
-   "sym": "STLAM.MI",
-   "name": "Stellantis",
-   "side": "SHORT",
-   "entry": 3.309999942779541,
-   "stop": 3.4069999967302596,
-   "tp": 3.2129998888288225,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.9x la media"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2026-12-02T12:15:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "SHORT",
-   "entry": 19.649999618530273,
-   "stop": 20.329999378749303,
-   "tp": 18.969999858311244,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2026-12-02T14:15:00+01:00",
-   "sym": "GC=F",
-   "name": "Oro",
-   "side": "LONG",
-   "entry": 3674.300048828125,
-   "stop": 3649.785958426339,
-   "tp": 3698.814139229911,
-   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 4.7x la media"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2026-12-02T14:15:00+01:00",
-   "sym": "CL=F",
-   "name": "Petrolio WTI",
-   "side": "SHORT",
-   "entry": 87.2300033569336,
-   "stop": 88.47857339041573,
-   "tp": 85.98143332345145,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 2.0x la media"
-  },
-  {
    "date": "2026-12-03",
    "time": "2026-12-03T12:45:00+01:00",
    "sym": "NG=F",
