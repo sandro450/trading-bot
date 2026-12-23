@@ -1,4 +1,27 @@
 {
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T15:15:00+01:00",
+   "sym": "CL=F",
+   "name": "Petrolio WTI",
+   "side": "SHORT",
+   "entry": 81.30000305175781,
+   "stop": 82.43714468819755,
+   "tp": 80.16286141531808,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 2.1x la media"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T15:15:00+01:00",
+   "sym": "BZ=F",
+   "name": "Petrolio Brent",
+   "side": "SHORT",
+   "entry": 88.30000305175781,
+   "stop": 89.31428963797433,
+   "tp": 87.2857164655413,
+   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo, volumi 1.3x la media"
+  }
+ ],
  "reported": "2026-12-22"
 }
