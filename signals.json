@@ -32,6 +32,28 @@
    "stop": 15.657143320356097,
    "tp": 15.10285690852574,
    "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T15:30:00+01:00",
+   "sym": "ENI.MI",
+   "name": "Eni",
+   "side": "LONG",
+   "entry": 25.0049991607666,
+   "stop": 24.879285267421178,
+   "tp": 25.130713054112025,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T15:30:00+01:00",
+   "sym": "ENEL.MI",
+   "name": "Enel",
+   "side": "LONG",
+   "entry": 10.081999778747559,
+   "stop": 10.04371384211949,
+   "tp": 10.120285715375628,
+   "note": "Rottura al rialzo dei massimi delle ultime 2 ore, compratori in controllo, volumi 1.2x la media"
   }
  ],
  "reported": "2026-12-29"
