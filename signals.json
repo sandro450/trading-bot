@@ -1,17 +1,6 @@
 {
  "signals": [
   {
-   "date": "2026-12-24",
-   "time": "2026-12-24T15:15:00+01:00",
-   "sym": "^VIX",
-   "name": "VIX",
-   "side": "SHORT",
-   "entry": 15.380000114440918,
-   "stop": 15.657143320356097,
-   "tp": 15.10285690852574,
-   "note": "Rottura al ribasso dei minimi delle ultime 2 ore, venditori in controllo"
-  },
-  {
    "date": "2026-12-30",
    "time": "2026-12-30T15:30:00+01:00",
    "sym": "ENI.MI",
